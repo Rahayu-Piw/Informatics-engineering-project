@@ -36,3 +36,17 @@ Currently Learning
 - Network Security
 - Ethical Hacking Fundamentals
 - Cloud Computing
+---
+
+## 🏨 Hotel Booking Demand — EDA & Machine Learning Project
+
+Proyek analisis data end-to-end pada dataset **Hotel Booking Demand** untuk memahami pola pembatalan booking, faktor dominan yang memengaruhi, serta rekomendasi bisnis.
+
+### Dataset
+- **Hotel Booking Demand** (`hotel_bookings.csv`) — 119.390 baris, 32 kolom.
+
+### Cara Menjalankan
+1. Clone repository ini
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
